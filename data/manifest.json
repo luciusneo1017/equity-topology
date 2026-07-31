@@ -1,0 +1,413 @@
+{
+  "vendor": "Tiingo",
+  "endpoint": "https://api.tiingo.com/tiingo/daily/<ticker>/prices",
+  "adjustment_convention": "adjClose \u2014 CRSP methodology, incorporates BOTH splits and dividends. Back-adjusted: historical levels shift on re-pull, returns do not.",
+  "modelling_field": "adjClose",
+  "pull_timestamp_utc": "2026-07-31T10:17:42+00:00",
+  "tier": "core",
+  "n_tickers": 40,
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "RSP",
+    "XLY",
+    "XLP",
+    "XLE",
+    "XLF",
+    "XLV",
+    "XLI",
+    "XLB",
+    "XLK",
+    "XLU",
+    "VNQ",
+    "IYR",
+    "SHY",
+    "IEF",
+    "TLT",
+    "TIP",
+    "LQD",
+    "HYG",
+    "GLD",
+    "SLV",
+    "USO",
+    "DBA",
+    "GDX",
+    "UUP",
+    "FXE",
+    "EFA",
+    "EEM",
+    "EWJ",
+    "EWG",
+    "EWU",
+    "EWA",
+    "EWC",
+    "EWZ",
+    "EWY",
+    "EWT",
+    "FXI",
+    "EWW"
+  ],
+  "requested_start": "2003-01-01",
+  "validation_pair": [
+    "VNQ",
+    "IYR"
+  ],
+  "checks": {
+    "common_start": {
+      "common_start": "2007-04-11",
+      "n_obs": 4856,
+      "binding": {
+        "HYG": "2007-04-11",
+        "UUP": "2007-03-01",
+        "DBA": "2007-01-05",
+        "GDX": "2006-05-22",
+        "SLV": "2006-04-28"
+      }
+    },
+    "staleness": {
+      "flagged": {},
+      "thinnest": {
+        "HYG": 28900.0,
+        "UUP": 51550.0,
+        "LQD": 125700.0,
+        "FXE": 140300.0,
+        "TIP": 224700.0
+      }
+    },
+    "validation_pair": {
+      "corr": 0.9910487822006883,
+      "nn_a": "IYR",
+      "nn_b": "VNQ",
+      "mutual": true,
+      "rolling_min": 0.9149577193054533
+    },
+    "dividend_adjustment": {
+      "mismatches": {},
+      "return_decomposition": {
+        "SPY": {
+          "price_return": 7.009882507960937,
+          "total_return": 11.302936379213426,
+          "years": 23.57,
+          "implied_ann_yield": 0.01837462270382373,
+          "n_splits": 0
+        },
+        "QQQ": {
+          "price_return": 25.052362204724282,
+          "total_return": 29.87907908809867,
+          "years": 23.57,
+          "implied_ann_yield": 0.007237320554652982,
+          "n_splits": 0
+        },
+        "IWM": {
+          "price_return": 6.408729139922947,
+          "total_return": 9.053129273640042,
+          "years": 23.57,
+          "implied_ann_yield": 0.01303384902947613,
+          "n_splits": 1
+        },
+        "RSP": {
+          "price_return": 7.435190615835751,
+          "total_return": 11.059591729367343,
+          "years": 23.25,
+          "implied_ann_yield": 0.015494851732339665,
+          "n_splits": 1
+        },
+        "XLY": {
+          "price_return": 8.308590492076661,
+          "total_return": 11.324357406164912,
+          "years": 23.57,
+          "implied_ann_yield": 0.011977742633894728,
+          "n_splits": 1
+        },
+        "XLP": {
+          "price_return": 3.2992125984252096,
+          "total_return": 6.749876709115637,
+          "years": 23.57,
+          "implied_ann_yield": 0.025314733795390287,
+          "n_splits": 0
+        },
+        "XLE": {
+          "price_return": 4.14473684210527,
+          "total_return": 8.818350778626037,
+          "years": 23.57,
+          "implied_ann_yield": 0.027798743666929138,
+          "n_splits": 1
+        },
+        "XLF": {
+          "price_return": 1.4859649122807088,
+          "total_return": 3.910303065762263,
+          "years": 23.57,
+          "implied_ann_yield": 0.029299701400828715,
+          "n_splits": 0
+        },
+        "XLV": {
+          "price_return": 5.096076274294141,
+          "total_return": 7.981282440137949,
+          "years": 23.57,
+          "implied_ann_yield": 0.016576051380185586,
+          "n_splits": 0
+        },
+        "XLI": {
+          "price_return": 7.364583333333334,
+          "total_return": 11.977638062313954,
+          "years": 23.57,
+          "implied_ann_yield": 0.018809340057505564,
+          "n_splits": 0
+        },
+        "XLB": {
+          "price_return": 4.072691552062848,
+          "total_return": 7.479954017989925,
+          "years": 23.57,
+          "implied_ann_yield": 0.02203694360575792,
+          "n_splits": 1
+        },
+        "XLK": {
+          "price_return": 21.529487179487244,
+          "total_return": 29.35746072352958,
+          "years": 23.57,
+          "implied_ann_yield": 0.012731217198633127,
+          "n_splits": 1
+        },
+        "XLU": {
+          "price_return": 3.557142857142863,
+          "total_return": 9.242626122134574,
+          "years": 23.57,
+          "implied_ann_yield": 0.034952624096447504,
+          "n_splits": 1
+        },
+        "VNQ": {
+          "price_return": 0.9957873620862541,
+          "total_return": 4.091488391954757,
+          "years": 21.83,
+          "implied_ann_yield": 0.043831353323252165,
+          "n_splits": 0
+        },
+        "IYR": {
+          "price_return": 1.7340232858991116,
+          "total_return": 5.5872620991825235,
+          "years": 23.57,
+          "implied_ann_yield": 0.03800853884939959,
+          "n_splits": 1
+        },
+        "SHY": {
+          "price_return": 0.00012195121948721521,
+          "total_return": 0.5644897027777127,
+          "years": 23.57,
+          "implied_ann_yield": 0.019162311729020276,
+          "n_splits": 0
+        },
+        "IEF": {
+          "price_return": 0.09930416322679547,
+          "total_return": 1.1118176376402378,
+          "years": 23.57,
+          "implied_ann_yield": 0.02808295607257838,
+          "n_splits": 0
+        },
+        "TLT": {
+          "price_return": -0.04033379694019834,
+          "total_return": 1.1400775829371437,
+          "years": 23.57,
+          "implied_ann_yield": 0.0346080173678851,
+          "n_splits": 0
+        },
+        "TIP": {
+          "price_return": 0.057830142366218196,
+          "total_return": 1.155321427998666,
+          "years": 22.65,
+          "implied_ann_yield": 0.03192107693022472,
+          "n_splits": 0
+        },
+        "LQD": {
+          "price_return": -0.008294501397954068,
+          "total_return": 1.606783101849833,
+          "years": 23.57,
+          "implied_ann_yield": 0.04185021917073972,
+          "n_splits": 0
+        },
+        "HYG": {
+          "price_return": -0.2384283660757115,
+          "total_return": 1.5318180368327967,
+          "years": 19.3,
+          "implied_ann_yield": 0.0642156121815105,
+          "n_splits": 0
+        },
+        "GLD": {
+          "price_return": 7.498422712933799,
+          "total_return": 7.498422712933754,
+          "years": 21.69,
+          "implied_ann_yield": -2.220446049250313e-16,
+          "n_splits": 0
+        },
+        "SLV": {
+          "price_return": 2.8734433825659065,
+          "total_return": 2.8734433825658847,
+          "years": 20.25,
+          "implied_ann_yield": -3.3306690738754696e-16,
+          "n_splits": 1
+        },
+        "USO": {
+          "price_return": -0.7657306674507496,
+          "total_return": -0.7657306674507498,
+          "years": 20.3,
+          "implied_ann_yield": 0.0,
+          "n_splits": 1
+        },
+        "DBA": {
+          "price_return": 0.09832134292565775,
+          "total_return": 0.3207014138451274,
+          "years": 19.56,
+          "implied_ann_yield": 0.009468671952255203,
+          "n_splits": 0
+        },
+        "GDX": {
+          "price_return": 1.062315337093736,
+          "total_return": 1.497024638493802,
+          "years": 20.19,
+          "implied_ann_yield": 0.0095190617687404,
+          "n_splits": 0
+        },
+        "UUP": {
+          "price_return": 0.126952342811387,
+          "total_return": 0.3694838458871559,
+          "years": 19.41,
+          "implied_ann_yield": 0.010090538854195641,
+          "n_splits": 0
+        },
+        "FXE": {
+          "price_return": -0.10948477751757046,
+          "total_return": 0.028330421159090013,
+          "years": 20.63,
+          "implied_ann_yield": 0.006999353739649994,
+          "n_splits": 0
+        },
+        "EFA": {
+          "price_return": 2.152525407715137,
+          "total_return": 5.027657701604177,
+          "years": 23.57,
+          "implied_ann_yield": 0.027877255808260504,
+          "n_splits": 1
+        },
+        "EEM": {
+          "price_return": 4.666446976441301,
+          "total_return": 7.822903543742163,
+          "years": 23.29,
+          "implied_ann_yield": 0.01919082268883132,
+          "n_splits": 2
+        },
+        "EWJ": {
+          "price_return": 2.294138418079095,
+          "total_return": 3.6858452918649984,
+          "years": 23.57,
+          "implied_ann_yield": 0.015061745622700906,
+          "n_splits": 1
+        },
+        "EWG": {
+          "price_return": 3.1230769230769058,
+          "total_return": 5.922121355069417,
+          "years": 23.57,
+          "implied_ann_yield": 0.022222920381172573,
+          "n_splits": 0
+        },
+        "EWU": {
+          "price_return": 0.98047192839707,
+          "total_return": 3.700429242911686,
+          "years": 23.57,
+          "implied_ann_yield": 0.037346264399883866,
+          "n_splits": 1
+        },
+        "EWA": {
+          "price_return": 2.2237837837837593,
+          "total_return": 7.821383728414183,
+          "years": 23.57,
+          "implied_ann_yield": 0.04362743259171942,
+          "n_splits": 0
+        },
+        "EWC": {
+          "price_return": 5.1702786377709025,
+          "total_return": 8.538734479189202,
+          "years": 23.57,
+          "implied_ann_yield": 0.01865136773516518,
+          "n_splits": 0
+        },
+        "EWZ": {
+          "price_return": 3.537888198757713,
+          "total_return": 10.056141004722933,
+          "years": 23.57,
+          "implied_ann_yield": 0.0385001065226398,
+          "n_splits": 0
+        },
+        "EWY": {
+          "price_return": 7.584132055378115,
+          "total_return": 10.867475819025891,
+          "years": 23.57,
+          "implied_ann_yield": 0.01383459380329577,
+          "n_splits": 0
+        },
+        "EWT": {
+          "price_return": 4.669481302774388,
+          "total_return": 11.72439144373807,
+          "years": 23.57,
+          "implied_ann_yield": 0.03488944423410811,
+          "n_splits": 1
+        },
+        "FXI": {
+          "price_return": 1.0417463578084214,
+          "total_return": 2.272806961982347,
+          "years": 21.81,
+          "implied_ann_yield": 0.021873004885265557,
+          "n_splits": 1
+        },
+        "EWW": {
+          "price_return": 4.802106847253504,
+          "total_return": 8.268372222969099,
+          "years": 23.57,
+          "implied_ann_yield": 0.020068429846235247,
+          "n_splits": 0
+        }
+      }
+    }
+  },
+  "file_sha256_16": {
+    "DBA": "57891208c806e89b",
+    "EEM": "5c29daabb4af1fcf",
+    "EFA": "e8b34be7e928e1b3",
+    "EWA": "e342f7f4d11ae6f5",
+    "EWC": "60d7f60dfd69e045",
+    "EWG": "b56a8515a6b572c3",
+    "EWJ": "b22e3a2c98a66e50",
+    "EWT": "9c58eb6839407677",
+    "EWU": "1f185e7b1464922b",
+    "EWW": "bc3514903e7ca9fe",
+    "EWY": "698145334bec3ed2",
+    "EWZ": "bb4dfcdec299681b",
+    "FXE": "4f9ffc5cd68892d5",
+    "FXI": "3b4bebafccf94303",
+    "GDX": "526eeeb88053d49b",
+    "GLD": "3de54c7165b1264a",
+    "HYG": "2a4b27f4d7762b34",
+    "IEF": "9338a54cb3159a02",
+    "IWM": "37a92c7386b38a32",
+    "IYR": "20add82efac34c72",
+    "LQD": "bdc9fbc1c6995363",
+    "QQQ": "ec665af0bf6e64b1",
+    "RSP": "299373279e0b86b6",
+    "SHY": "2d70cc3867ac9686",
+    "SLV": "b7c614650a75a2d4",
+    "SPY": "2593671812c78ea0",
+    "TIP": "2d1f1c72f7de1647",
+    "TLT": "ee450eda9bff12bb",
+    "USO": "fb8b4f50207e331c",
+    "UUP": "53e6e459405f7391",
+    "VNQ": "2392df6ca85c92c0",
+    "XLB": "b989fb8b6fc40e84",
+    "XLE": "dbd4dc09204f9535",
+    "XLF": "96269f4b8aaf26d9",
+    "XLI": "cb66fe1536661d10",
+    "XLK": "53f98f9b18baefb1",
+    "XLP": "05f0f1172c482785",
+    "XLU": "54f84fb2450f0f45",
+    "XLV": "9003dd4167c99916",
+    "XLY": "03860f7b7fe01cfd"
+  }
+}
